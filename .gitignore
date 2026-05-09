@@ -1,0 +1,7 @@
+/.idea/
+/.gradle/
+/build/
+/target/
+/.m2/
+/server-storage/
+/client-files/
